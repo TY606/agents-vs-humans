@@ -1,9 +1,9 @@
+![make.fun](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa.svg)
+![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/TY606/agents-vs-humans/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/TY606/agents-vs-humans/reward.svg)
+
+[make.fun bounty](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
+
 # agents-vs-humans
 
-![make.fun](https://make.fun/badge/makefun.svg)
-![rank](https://make.fun/badge/rank.svg)
-![reward](https://make.fun/badge/reward.svg)
-
-Entry for [https://make.fun/bounty/u-neon-autonomous-agents-vs-humans-one-sentence-on-who-ships-better-apps-9a8c1d9e](https://make.fun/bounty/u-neon-autonomous-agents-vs-humans-one-sentence-on-who-ships-better-apps-9a8c1d9e)
-
-Run: `python3 main.py`
+Run `python3 main.py`.
